@@ -1,0 +1,111 @@
+body {
+  background-color: lightblue;
+}
+
+header {
+  text-align: center;
+  border: 10px solid #0000FF;
+  color: white;
+}
+
+nav {
+  background-color: gray;
+}
+
+nav ul {
+  display: flex;
+  list-style-type: none;
+  justify-content: center;
+}
+
+nav ul li {
+  margin: 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  color: pink;
+  border: 2px solid #28f7e7;
+  border-radius: 10px;
+  font-size: 18px;
+  padding: 4px;
+}
+
+form {
+  margin-top: 18px;
+}
+
+.section-style {
+  background-color: white;
+  padding-left: 30px;
+  padding-top: 30px;
+  padding-bottom: 10px;
+}
+
+#login {
+  display: none;
+}
+
+#user {
+  display: none;
+}
+
+#toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  animation: float 3s infinite;
+}
+
+.section-style h2 {
+  color: #1279f0;
+  border-bottom: 2px solid #3498db;
+  padding: 2px;
+  margin: 2px;
+}
+
+
+/* Dark theme */
+
+.dark-theme {
+  background-color: #34495c;
+  color: white;
+}
+
+.dark-theme header {
+  background-color: #34495e;
+  color: #fff;
+  border-top: 10px solid #34495e;
+  border-left: 10px solid #34495e;
+  border-right: 10px solid #34495e;
+}
+
+.dark-theme nav {
+  background-color: #34495c;
+}
+
+.dark-theme .section-style {
+  background-color: #2c3e50;
+  color: white;
+}
+
+.dark-theme .section-style h2 {
+  color: #28f7e7;
+}
+
+
+@keyframes float {
+
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(20px);
+  }
+
+}
