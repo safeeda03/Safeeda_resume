@@ -1,4 +1,5 @@
 let age = 22;
+
 let my_name = "safeeda";
 
 
@@ -22,6 +23,7 @@ function greet_person(name) {
   alert("Hi, welcome to my webpage " + name);
 
 }
+
 
 // Do not automatically call it
 // greet_person("safeeda");
@@ -48,11 +50,13 @@ if (age > 21) {
   console.log("You are free to go in");
 
 }
+
 else if (age > 18) {
 
   console.log("Entry only with a guardian");
 
 }
+
 else {
 
   console.log("Entry denied");
@@ -67,7 +71,8 @@ else {
 for (let counter = 1; counter <= 10; counter++) {
 
   console.log(
-    "The current value of the counter variable is " + counter
+    "The current value of the counter variable is "
+    + counter
   );
 
   console.log("safeeda");
@@ -92,7 +97,7 @@ let control_of_education =
 
 control_of_education.addEventListener(
   "click",
-  function() {
+  function () {
 
     control_of_education.innerHTML =
       "Education was clicked!";
@@ -111,7 +116,8 @@ let control_of_admin_section =
 
 function ShowAdminLogin() {
 
-  control_of_admin_section.style.display = "block";
+  control_of_admin_section.style.display =
+    "block";
 
   control_of_admin_section.scrollIntoView({
     behavior: "smooth"
@@ -127,22 +133,28 @@ function ShowAdminLogin() {
 let control_of_admin_forms =
   document.getElementById("admin-form");
 
+
 let control_of_user_responses_section =
   document.getElementById("user");
 
 
 control_of_admin_forms.addEventListener(
   "submit",
-  async function(event) {
+  async function (event) {
 
     event.preventDefault();
 
 
     let username =
-      document.getElementById("input_username").value;
+      document.getElementById(
+        "input_username"
+      ).value;
+
 
     let password =
-      document.getElementById("input_password").value;
+      document.getElementById(
+        "input_password"
+      ).value;
 
 
     try {
@@ -150,10 +162,12 @@ control_of_admin_forms.addEventListener(
       const response = await fetch(
         GOOGLE_SCRIPT_URL,
         {
+
           method: "POST",
 
           headers: {
-            "Content-Type": "text/plain;charset=utf-8"
+            "Content-Type":
+              "text/plain;charset=utf-8"
           },
 
           body: JSON.stringify({
@@ -178,15 +192,19 @@ control_of_admin_forms.addEventListener(
 
         alert("Access granted!");
 
+
         control_of_admin_section.style.display =
           "none";
+
 
         control_of_user_responses_section.style.display =
           "block";
 
+
         get_messages();
 
       }
+
       else {
 
         alert("Access denied!");
@@ -194,12 +212,14 @@ control_of_admin_forms.addEventListener(
       }
 
     }
+
     catch (error) {
 
       console.log(
         "Login error:",
         error
       );
+
 
       alert(
         "Unable to connect to Google Sheet!"
@@ -221,7 +241,7 @@ let control_of_toggleBtn =
 
 control_of_toggleBtn.addEventListener(
   "click",
-  function() {
+  function () {
 
     document.body.classList.toggle(
       "dark-theme"
@@ -241,7 +261,7 @@ let control_of_contact_form =
 
 control_of_contact_form.addEventListener(
   "submit",
-  async function(event) {
+  async function (event) {
 
     event.preventDefault();
 
@@ -249,8 +269,10 @@ control_of_contact_form.addEventListener(
     let name =
       document.getElementById("name").value;
 
+
     let email =
       document.getElementById("email").value;
+
 
     let msg =
       document.getElementById("message").value;
@@ -261,10 +283,12 @@ control_of_contact_form.addEventListener(
       const response = await fetch(
         GOOGLE_SCRIPT_URL,
         {
+
           method: "POST",
 
           headers: {
-            "Content-Type": "text/plain;charset=utf-8"
+            "Content-Type":
+              "text/plain;charset=utf-8"
           },
 
           body: JSON.stringify({
@@ -293,26 +317,31 @@ control_of_contact_form.addEventListener(
           "Message submitted successfully!"
         );
 
+
         control_of_contact_form.reset();
 
       }
+
       else {
 
         alert(
           "Message could not be saved!"
         );
 
+
         console.log(result);
 
       }
 
     }
+
     catch (error) {
 
       console.log(
         "Error sending message:",
         error
       );
+
 
       alert(
         "Unable to connect to Google Sheet!"
@@ -346,7 +375,9 @@ async function get_messages() {
         "Could not get messages!"
       );
 
+
       console.log(result);
+
 
       return;
 
@@ -366,13 +397,14 @@ async function get_messages() {
 
 
     result.messages.forEach(
-      function(message) {
+      function (message) {
 
         let control_of_new_div =
           document.createElement("div");
 
 
         control_of_new_div.innerHTML = `
+
           <p>
             <strong>Name:</strong>
             ${message.name}
@@ -394,6 +426,7 @@ async function get_messages() {
           </p>
 
           <hr>
+
         `;
 
 
@@ -405,12 +438,14 @@ async function get_messages() {
     );
 
   }
+
   catch (error) {
 
     console.log(
       "Error getting messages:",
       error
     );
+
 
     alert(
       "Unable to load messages!"

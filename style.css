@@ -1,445 +1,453 @@
-/* =====================================================
-   GENERAL
-===================================================== */
+
 
 body {
+
+  background-color: lightblue;
+
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #f4f1ff;
-  color: #29243a;
-  transition: 0.4s;
+
+  font-family: Arial, sans-serif;
+
+  color: #333;
+
 }
 
-
-/* =====================================================
-   HEADER
-===================================================== */
-
 header {
+
   text-align: center;
-  background-color: #6c5ce7;
+
+  background-color: #3498db;
+
+  border: 10px solid #0000FF;
+
   color: white;
-  padding: 35px 20px;
-  border: none;
-  box-shadow: 0 4px 15px rgba(108, 92, 231, 0.3);
+
+  padding: 25px 10px;
+
 }
 
 header h1 {
-  margin: 0;
-  font-size: 32px;
+
+  margin: 5px;
+
 }
 
 header p {
-  margin-top: 10px;
-  font-size: 17px;
+
+  margin: 8px;
+
+  font-size: 18px;
+
 }
 
-
-/* =====================================================
-   NAVIGATION
-===================================================== */
-
 nav {
-  background-color: #ffffff;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
-  position: sticky;
-  top: 0;
-  z-index: 10;
+
+  background-color: #34495e;
+
+  width: 100%;
+
 }
 
 nav ul {
+
   display: flex;
+
+  flex-direction: row;
+
+  flex-wrap: nowrap;
+
   list-style-type: none;
+
   justify-content: center;
+
   align-items: center;
-  flex-wrap: wrap;
+
   margin: 0;
-  padding: 12px;
+
+  padding: 12px 5px;
+
 }
 
 nav ul li {
-  margin: 5px 12px;
+
+  margin: 5px 10px;
+
+  white-space: nowrap;
+
 }
 
 nav ul li a {
-  color: #5145a8;
+
+  color: white;
+
   text-decoration: none;
-  font-weight: bold;
-  padding: 8px 12px;
+
+  padding: 7px 10px;
+
   border-radius: 8px;
+
   transition: 0.3s;
+
 }
 
 nav ul li a:hover {
+
   color: white;
-  background-color: #6c5ce7;
+
+  background-color: #3498db;
+
+  border: 2px solid #28f7e7;
+
+  border-radius: 10px;
+
+  font-size: 18px;
+
+  padding: 6px 10px;
+
 }
-
-
-/* =====================================================
-   TOGGLE BUTTON
-===================================================== */
-
 #toggle {
+
   position: fixed;
+
   top: 20px;
+
   right: 20px;
 
-  background-color: #6c5ce7;
-  color: white;
+  padding: 10px 15px;
 
   border: none;
-  border-radius: 25px;
 
-  padding: 10px 18px;
+  border-radius: 20px;
+
+  background-color: #1279f0;
+
+  color: white;
 
   cursor: pointer;
 
-  font-weight: bold;
-
-  box-shadow: 0 4px 12px rgba(108, 92, 231, 0.3);
-
   animation: float 3s infinite;
 
-  z-index: 20;
+  z-index: 1000;
+
 }
 
 #toggle:hover {
-  background-color: #5145a8;
+
+  background-color: #0d5fc0;
+
 }
 
-
-/* =====================================================
-   SECTIONS
-===================================================== */
-
 .section-style {
+
   background-color: white;
 
-  margin: 25px auto;
+  margin: 20px;
 
   padding: 30px;
 
-  width: 85%;
+  border-radius: 12px;
 
-  max-width: 1000px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 
-  border-radius: 15px;
-
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
-
-  transition: 0.3s;
 }
-
-.section-style:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 25px rgba(108, 92, 231, 0.15);
-}
-
-
-/* =====================================================
-   SECTION HEADINGS
-===================================================== */
 
 .section-style h2 {
-  color: #6c5ce7;
 
-  border-bottom: 2px solid #ddd6ff;
+  color: #1279f0;
 
-  padding-bottom: 10px;
+  border-bottom: 2px solid #3498db;
 
-  margin-top: 0;
+  padding: 8px;
+
+  margin: 2px 0 20px 0;
+
 }
 
-
-/* =====================================================
-   EDUCATION
-===================================================== */
-
 #education h3 {
-  color: #5145a8;
-  margin-top: 25px;
+
+  color: #34495e;
+
+  margin-bottom: 5px;
+
 }
 
 #education p {
-  color: #666;
+
+  margin-top: 5px;
+
+}
+
+#work p {
+
+  font-size: 17px;
+
 }
 
 
-/* =====================================================
-   FORMS
-===================================================== */
+#internships h3 {
+
+  color: #34495e;
+
+}
+#projects h3 {
+
+  color: #34495e;
+
+}
 
 form {
+
   margin-top: 18px;
+
 }
 
 form div {
-  margin-bottom: 18px;
+
+  margin-bottom: 15px;
+
 }
 
 label {
-  display: block;
 
-  margin-bottom: 7px;
+  display: inline-block;
+
+  width: 100px;
 
   font-weight: bold;
 
-  color: #5145a8;
 }
 
 input,
 textarea {
-  width: 95%;
 
-  padding: 12px;
+  padding: 8px;
 
-  border: 1px solid #d8d2f2;
+  border: 1px solid #bbb;
 
-  border-radius: 8px;
+  border-radius: 6px;
 
-  font-size: 15px;
+  width: 250px;
 
-  outline: none;
+  font-size: 14px;
 
-  background-color: #faf9ff;
-
-  transition: 0.3s;
-}
-
-input:focus,
-textarea:focus {
-  border-color: #6c5ce7;
-
-  box-shadow: 0 0 0 3px #e9e5ff;
 }
 
 textarea {
-  min-height: 100px;
+
+  height: 80px;
 
   resize: vertical;
+
 }
 
 
-/* =====================================================
-   FORM BUTTONS
-===================================================== */
+
 
 form button {
-  background-color: #6c5ce7;
+
+  background-color: #1279f0;
 
   color: white;
 
   border: none;
 
-  border-radius: 8px;
+  padding: 9px 18px;
 
-  padding: 11px 25px;
-
-  font-size: 15px;
-
-  font-weight: bold;
+  border-radius: 7px;
 
   cursor: pointer;
 
-  transition: 0.3s;
 }
 
 form button:hover {
-  background-color: #5145a8;
 
-  transform: translateY(-2px);
+  background-color: #0d5fc0;
+
 }
 
 
-/* =====================================================
-   LOGIN SECTION
-===================================================== */
+
 
 #login {
+
   display: none;
+
 }
+
+
+
 
 #user {
+
   display: none;
+
 }
 
-
-/* =====================================================
-   USER MESSAGES
-===================================================== */
-
 #user-responses {
-  margin-top: 20px;
+
+  margin-top: 15px;
+
 }
 
 #user-responses div {
-  background-color: #f8f6ff;
 
-  border-left: 5px solid #6c5ce7;
+  background-color: #f5f9ff;
 
   padding: 15px;
 
-  margin-bottom: 15px;
+  margin-bottom: 12px;
 
-  border-radius: 8px;
+  border-left: 4px solid #3498db;
+
+  border-radius: 6px;
+
 }
 
-#user-responses p {
-  margin: 8px 0;
+
+
+
+.dark-theme {
+
+  background-color: #1e272e;
+
+  color: white;
+
+}
+
+.dark-theme header {
+
+  background-color: #263238;
+
+  color: #fff;
+
+  border-top: 10px solid #263238;
+
+  border-left: 10px solid #263238;
+
+  border-right: 10px solid #263238;
+
+}
+
+.dark-theme nav {
+
+  background-color: #263238;
+
+}
+
+.dark-theme .section-style {
+
+  background-color: #2f3e46;
+
+  color: white;
+
+}
+
+.dark-theme .section-style h2 {
+
+  color: #28f7e7;
+
+  border-bottom-color: #28f7e7;
+
+}
+
+.dark-theme #education h3,
+.dark-theme #internships h3,
+.dark-theme #projects h3 {
+
+  color: #28f7e7;
+
+}
+
+.dark-theme input,
+.dark-theme textarea {
+
+  background-color: #455a64;
+
+  color: white;
+
+  border-color: #78909c;
+
+}
+
+.dark-theme #user-responses div {
+
+  background-color: #37474f;
+
 }
 
 
-/* =====================================================
-   FOOTER
-===================================================== */
+
 
 footer {
-  background-color: #29243a;
+
+  background-color: #34495e;
 
   color: white;
 
   text-align: center;
 
-  padding: 20px;
+  padding: 18px;
 
-  margin-top: 40px;
+  margin-top: 20px;
+
 }
 
 
-/* =====================================================
-   DARK THEME
-===================================================== */
 
-.dark-theme {
-  background-color: #171525;
-
-  color: #eeeeee;
-}
-
-.dark-theme header {
-  background-color: #292344;
-
-  color: white;
-}
-
-.dark-theme nav {
-  background-color: #211d35;
-}
-
-.dark-theme nav ul li a {
-  color: #dcd6ff;
-}
-
-.dark-theme nav ul li a:hover {
-  color: white;
-
-  background-color: #6c5ce7;
-}
-
-.dark-theme .section-style {
-  background-color: #242038;
-
-  color: #eeeeee;
-
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
-}
-
-.dark-theme .section-style h2 {
-  color: #a99cff;
-
-  border-bottom-color: #49416f;
-}
-
-.dark-theme #education h3 {
-  color: #a99cff;
-}
-
-.dark-theme #education p {
-  color: #cccccc;
-}
-
-.dark-theme label {
-  color: #c0b8ff;
-}
-
-.dark-theme input,
-.dark-theme textarea {
-  background-color: #302b49;
-
-  color: white;
-
-  border-color: #514a70;
-}
-
-.dark-theme input:focus,
-.dark-theme textarea:focus {
-  border-color: #a99cff;
-
-  box-shadow: 0 0 0 3px #393252;
-}
-
-.dark-theme #user-responses div {
-  background-color: #302b49;
-
-  border-left-color: #a99cff;
-}
-
-.dark-theme footer {
-  background-color: #100e19;
-}
-
-
-/* =====================================================
-   FLOATING ANIMATION
-===================================================== */
 
 @keyframes float {
 
-  0%, 100% {
+  0%,
+  100% {
+
     transform: translateY(0px);
+
   }
 
   50% {
-    transform: translateY(8px);
+
+    transform: translateY(20px);
+
   }
 
 }
-
-
-/* =====================================================
-   MOBILE RESPONSIVE
-===================================================== */
-
 @media (max-width: 700px) {
+ nav ul {
 
-  header h1 {
-    font-size: 25px;
-  }
+    display: flex;
 
-  nav ul {
-    flex-direction: column;
+    flex-direction: row;
+
+    flex-wrap: nowrap;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 8px 2px;
+
   }
 
   nav ul li {
-    margin: 5px;
+
+    margin: 3px 4px;
+
   }
 
-  #toggle {
-    top: 10px;
-    right: 10px;
-    padding: 8px 12px;
+  nav ul li a {
+
+    font-size: 11px;
+
+    padding: 5px;
+
+  }
+
+  nav ul li a:hover {
+
     font-size: 12px;
-  }
 
-  .section-style {
-    width: 80%;
-    padding: 22px;
-  }
+    padding: 5px;
 
-  input,
-  textarea {
-    width: 90%;
   }
 
 }
