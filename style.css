@@ -1,50 +1,260 @@
+/* =====================================================
+   GENERAL
+===================================================== */
+
 body {
-  background-color: lightblue;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f1ff;
+  color: #29243a;
+  transition: 0.4s;
 }
+
+
+/* =====================================================
+   HEADER
+===================================================== */
 
 header {
   text-align: center;
-  border: 10px solid #0000FF;
+  background-color: #6c5ce7;
   color: white;
+  padding: 35px 20px;
+  border: none;
+  box-shadow: 0 4px 15px rgba(108, 92, 231, 0.3);
 }
 
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 17px;
+}
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
 nav {
-  background-color: gray;
+  background-color: #ffffff;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 nav ul {
   display: flex;
   list-style-type: none;
   justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 12px;
 }
 
 nav ul li {
-  margin: 10px;
+  margin: 5px 12px;
 }
 
 nav ul li a {
-  color: white;
+  color: #5145a8;
   text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: 0.3s;
 }
 
 nav ul li a:hover {
-  color: pink;
-  border: 2px solid #28f7e7;
-  border-radius: 10px;
-  font-size: 18px;
-  padding: 4px;
+  color: white;
+  background-color: #6c5ce7;
 }
+
+
+/* =====================================================
+   TOGGLE BUTTON
+===================================================== */
+
+#toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+
+  background-color: #6c5ce7;
+  color: white;
+
+  border: none;
+  border-radius: 25px;
+
+  padding: 10px 18px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+  box-shadow: 0 4px 12px rgba(108, 92, 231, 0.3);
+
+  animation: float 3s infinite;
+
+  z-index: 20;
+}
+
+#toggle:hover {
+  background-color: #5145a8;
+}
+
+
+/* =====================================================
+   SECTIONS
+===================================================== */
+
+.section-style {
+  background-color: white;
+
+  margin: 25px auto;
+
+  padding: 30px;
+
+  width: 85%;
+
+  max-width: 1000px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s;
+}
+
+.section-style:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(108, 92, 231, 0.15);
+}
+
+
+/* =====================================================
+   SECTION HEADINGS
+===================================================== */
+
+.section-style h2 {
+  color: #6c5ce7;
+
+  border-bottom: 2px solid #ddd6ff;
+
+  padding-bottom: 10px;
+
+  margin-top: 0;
+}
+
+
+/* =====================================================
+   EDUCATION
+===================================================== */
+
+#education h3 {
+  color: #5145a8;
+  margin-top: 25px;
+}
+
+#education p {
+  color: #666;
+}
+
+
+/* =====================================================
+   FORMS
+===================================================== */
 
 form {
   margin-top: 18px;
 }
 
-.section-style {
-  background-color: white;
-  padding-left: 30px;
-  padding-top: 30px;
-  padding-bottom: 10px;
+form div {
+  margin-bottom: 18px;
 }
+
+label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  font-weight: bold;
+
+  color: #5145a8;
+}
+
+input,
+textarea {
+  width: 95%;
+
+  padding: 12px;
+
+  border: 1px solid #d8d2f2;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+
+  outline: none;
+
+  background-color: #faf9ff;
+
+  transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #6c5ce7;
+
+  box-shadow: 0 0 0 3px #e9e5ff;
+}
+
+textarea {
+  min-height: 100px;
+
+  resize: vertical;
+}
+
+
+/* =====================================================
+   FORM BUTTONS
+===================================================== */
+
+form button {
+  background-color: #6c5ce7;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 8px;
+
+  padding: 11px 25px;
+
+  font-size: 15px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #5145a8;
+
+  transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   LOGIN SECTION
+===================================================== */
 
 #login {
   display: none;
@@ -54,49 +264,135 @@ form {
   display: none;
 }
 
-#toggle {
-  position: fixed;
-  top: 20px;
-  right: 20px;
-  animation: float 3s infinite;
+
+/* =====================================================
+   USER MESSAGES
+===================================================== */
+
+#user-responses {
+  margin-top: 20px;
 }
 
-.section-style h2 {
-  color: #1279f0;
-  border-bottom: 2px solid #3498db;
-  padding: 2px;
-  margin: 2px;
+#user-responses div {
+  background-color: #f8f6ff;
+
+  border-left: 5px solid #6c5ce7;
+
+  padding: 15px;
+
+  margin-bottom: 15px;
+
+  border-radius: 8px;
+}
+
+#user-responses p {
+  margin: 8px 0;
 }
 
 
-/* Dark theme */
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+  background-color: #29243a;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 20px;
+
+  margin-top: 40px;
+}
+
+
+/* =====================================================
+   DARK THEME
+===================================================== */
 
 .dark-theme {
-  background-color: #34495c;
-  color: white;
+  background-color: #171525;
+
+  color: #eeeeee;
 }
 
 .dark-theme header {
-  background-color: #34495e;
-  color: #fff;
-  border-top: 10px solid #34495e;
-  border-left: 10px solid #34495e;
-  border-right: 10px solid #34495e;
-}
+  background-color: #292344;
 
-.dark-theme nav {
-  background-color: #34495c;
-}
-
-.dark-theme .section-style {
-  background-color: #2c3e50;
   color: white;
 }
 
-.dark-theme .section-style h2 {
-  color: #28f7e7;
+.dark-theme nav {
+  background-color: #211d35;
 }
 
+.dark-theme nav ul li a {
+  color: #dcd6ff;
+}
+
+.dark-theme nav ul li a:hover {
+  color: white;
+
+  background-color: #6c5ce7;
+}
+
+.dark-theme .section-style {
+  background-color: #242038;
+
+  color: #eeeeee;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.dark-theme .section-style h2 {
+  color: #a99cff;
+
+  border-bottom-color: #49416f;
+}
+
+.dark-theme #education h3 {
+  color: #a99cff;
+}
+
+.dark-theme #education p {
+  color: #cccccc;
+}
+
+.dark-theme label {
+  color: #c0b8ff;
+}
+
+.dark-theme input,
+.dark-theme textarea {
+  background-color: #302b49;
+
+  color: white;
+
+  border-color: #514a70;
+}
+
+.dark-theme input:focus,
+.dark-theme textarea:focus {
+  border-color: #a99cff;
+
+  box-shadow: 0 0 0 3px #393252;
+}
+
+.dark-theme #user-responses div {
+  background-color: #302b49;
+
+  border-left-color: #a99cff;
+}
+
+.dark-theme footer {
+  background-color: #100e19;
+}
+
+
+/* =====================================================
+   FLOATING ANIMATION
+===================================================== */
 
 @keyframes float {
 
@@ -105,7 +401,45 @@ form {
   }
 
   50% {
-    transform: translateY(20px);
+    transform: translateY(8px);
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE RESPONSIVE
+===================================================== */
+
+@media (max-width: 700px) {
+
+  header h1 {
+    font-size: 25px;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+  nav ul li {
+    margin: 5px;
+  }
+
+  #toggle {
+    top: 10px;
+    right: 10px;
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+
+  .section-style {
+    width: 80%;
+    padding: 22px;
+  }
+
+  input,
+  textarea {
+    width: 90%;
   }
 
 }
